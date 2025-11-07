@@ -1,4 +1,3 @@
-```markdown
 # 🐑 Sheeps — YouTube Image Replacer Extension
 
 Ever looked at YouTube and thought, *"This place needs more sheep"*?  
@@ -13,42 +12,21 @@ Well, this Chrome Extension fixes that. It replaces every YouTube image with ado
 - 💾 Uses **local images**, no external links required.
 - 🧠 Built with **Manifest v3** (latest Chrome extension format).
 
----
-
-## 📂 Project Structure
-
-```
-
-Sheeps/
-├── manifest.json
-├── Content.js
-└── images/
-├── sheep1.jpg
-├── sheep2.jpg
-├── sheep3.jpg
-├── sheep4.jpg
-├── sheep5.jpg
-├── sheep6.jpg
-├── sheep7.jpg
-├── sheep8.jpg
-└── sheep9.jpg
-
-````
 
 ---
 
 ## ⚙️ Installation
 
 1. Clone this repo or download it as a ZIP:
-   ```bash
-   git clone https://github.com/YOUR_USERNAME/sheeps-extension.git
+ ```bash
+   git clone https://github.com/NaghamAlamtori/Youtube_Sheep-Extension.git
 ````
 
 2. Open **Google Chrome** and go to:
 
-   ```
+ ```
    chrome://extensions/
-   ```
+ ```
 
 3. Enable **Developer Mode** (toggle in the top right corner).
 
